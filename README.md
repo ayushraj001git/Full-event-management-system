@@ -16,3 +16,4 @@ React, Vite, Tailwind CSS, react-qr-code, lucide-react
 ## Current scope
 This is a frontend MVP. Data is saved in the browser (localStorage), and the role switcher is for demo use without login.
 The "AWS Architecture" tab is the planned scaling design (Cognito, API Gateway, Lambda, DynamoDB); it is not yet implemented.
+DIRECT LINK [https://full-event-management-system.vercel.app/](https://full-event-management-system.vercel.app/)
